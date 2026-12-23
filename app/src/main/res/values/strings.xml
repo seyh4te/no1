@@ -1,0 +1,438 @@
+<resources>
+    <string name="app_name">MY MONEY</string>
+    <string name="app_tagline">Private, offline clarity for every riel and dollar.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_statistics">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_back">Back</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_add">Add</string>
+    <string name="action_clear">Clear</string>
+    <string name="label_all">All</string>
+    <string name="label_income">Income</string>
+    <string name="label_expense">Expense</string>
+    <string name="label_currency_usd">USD ($)</string>
+    <string name="label_currency_khr">KHR (៛)</string>
+    <string name="label_none">None</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Track Every Dollar &amp; Riel</string>
+    <string name="onboarding_desc_1">Log daily income and expenses in seconds with USD ($) and Cambodian Riel (៛) kept cleanly separate until you choose to convert.</string>
+    <string name="onboarding_title_2">Visual Clarity &amp; Smart Budgets</string>
+    <string name="onboarding_desc_2">Explore interactive spending donut charts, monthly trends, and category budgets that warn you before overspending—100% offline.</string>
+    <string name="onboarding_title_3">Make MY MONEY Yours</string>
+    <string name="onboarding_desc_3">Choose your preferred language and starting currency. You can update these anytime in Settings.</string>
+    <string name="onboarding_pick_language">Language</string>
+    <string name="onboarding_pick_currency">Default Display Currency</string>
+    <string name="onboarding_step_indicator">Step %1$d of %2$d</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_total_balance">Total Balance</string>
+    <string name="home_total_income">Total Income</string>
+    <string name="home_total_expenses">Total Expenses</string>
+    <string name="home_monthly_overview">Monthly Financial Overview</string>
+    <string name="home_quick_add_income">Add Income</string>
+    <string name="home_quick_add_expense">Add Expense</string>
+    <string name="home_spending_by_category">Spending by Category</string>
+    <string name="home_recent_transactions">Recent Transactions</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_no_transactions_title">No transactions this month</string>
+    <string name="home_no_transactions_desc">Tap Add Income or Add Expense to record your first entry.</string>
+    <string name="home_no_expenses_chart">No expenses recorded for %1$s yet.</string>
+    <string name="home_converted_note">Converted at 1 USD = %1$s ៛</string>
+    <string name="home_separate_currencies_note">Currencies tracked separately</string>
+    <string name="home_tap_slice_hint">Tap a slice to inspect category</string>
+    <string name="home_budget_alerts_title">Budget Alerts</string>
+    <string name="home_manage_budgets">Budgets</string>
+    <string name="home_recurring_shortcut">Recurring</string>
+    <string name="home_current_budget_status">Current Budget Status</string>
+    <string name="home_no_budgets_yet">No budgets set for this month. Tap to create one.</string>
+    <string name="home_expense_trend_title">Monthly Expense Trend</string>
+    <string name="home_trend_6_months">6 Months</string>
+    <string name="home_trend_daily">Daily</string>
+    <string name="home_trend_peak_month">Peak: %1$s (%2$s)</string>
+    <string name="home_trend_tap_hint">Tap a point to inspect monthly total</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="tx_add_title">Add Transaction</string>
+    <string name="tx_edit_title">Edit Transaction</string>
+    <string name="tx_field_amount">Amount</string>
+    <string name="tx_field_title">Title / Description</string>
+    <string name="tx_field_title_hint">e.g., Morning Coffee, Monthly Salary</string>
+    <string name="tx_field_category">Category</string>
+    <string name="tx_field_date">Date</string>
+    <string name="tx_field_currency">Currency</string>
+    <string name="tx_field_note">Notes (Optional)</string>
+    <string name="tx_field_note_hint">Add extra details or receipt memo</string>
+    <string name="tx_add_custom_category">New Category</string>
+    <string name="tx_delete_confirm_title">Delete Transaction?</string>
+    <string name="tx_delete_confirm_msg">This transaction will be permanently removed from your local ledger.</string>
+    <string name="tx_error_invalid_amount">Enter a valid amount greater than zero.</string>
+    <string name="tx_error_missing_category">Please select a category.</string>
+    <string name="tx_error_missing_title">Please enter a transaction title.</string>
+    <string name="tx_saved_msg">Transaction saved</string>
+    <string name="tx_deleted_msg">Transaction deleted</string>
+
+    <!-- Transaction History -->
+    <string name="history_title">Transaction History</string>
+    <string name="history_search_hint">Search by note, category, or title…</string>
+    <string name="history_filter_all_categories">All Categories</string>
+    <string name="history_filter_all_dates">All Dates</string>
+    <string name="history_filter_this_month">This Month</string>
+    <string name="history_filter_last_7_days">Last 7 Days</string>
+    <string name="history_filter_custom_date">Pick Date</string>
+    <string name="history_empty_title">No matching transactions</string>
+    <string name="history_empty_desc">Try clearing a filter or adding a new transaction.</string>
+    <string name="history_count_label">%1$d transactions</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Monthly Statistics</string>
+    <string name="stats_net_savings">Net Savings</string>
+    <string name="stats_savings_rate">Savings Rate</string>
+    <string name="stats_prev_month_comparison">vs. Previous Month</string>
+    <string name="stats_income_vs_expense">Income vs. Expense (6 Months)</string>
+    <string name="stats_spending_trend">Daily Spending Trend</string>
+    <string name="stats_category_breakdown">Category Breakdown</string>
+    <string name="stats_no_change">Same as last month</string>
+    <string name="stats_no_prev_data">No previous month baseline</string>
+    <string name="stats_empty_desc">Record transactions in this month to unlock income, expense, and trend insights.</string>
+
+    <!-- Budgets -->
+    <string name="budgets_title">Budget Management</string>
+    <string name="budgets_add">Create Budget</string>
+    <string name="budgets_edit">Edit Budget</string>
+    <string name="budgets_overall_monthly">Overall Monthly Budget</string>
+    <string name="budgets_category_label">Category (Optional for Overall)</string>
+    <string name="budgets_limit_label">Monthly Limit</string>
+    <string name="budgets_threshold_label">Alert Threshold (%)</string>
+    <string name="budgets_spent_of">%1$s spent of %2$s</string>
+    <string name="budgets_remaining">%1$s remaining</string>
+    <string name="budgets_over_by">Over by %1$s</string>
+    <string name="budgets_status_safe">On Track</string>
+    <string name="budgets_status_approaching">Approaching Limit</string>
+    <string name="budgets_status_exceeded">Budget Exceeded</string>
+    <string name="budgets_empty_title">No budgets for this month</string>
+    <string name="budgets_empty_desc">Set monthly limits for overall spending or specific categories to stay on target.</string>
+    <string name="budgets_delete_confirm_title">Delete Budget?</string>
+    <string name="budgets_delete_confirm_msg">Remove this monthly budget limit?</string>
+    <string name="budgets_notif_channel_name">Budget Alerts</string>
+    <string name="budgets_notif_channel_desc">Alerts when monthly spending approaches or exceeds a budget limit.</string>
+    <string name="budgets_notif_approaching_title">Approaching %1$s Budget</string>
+    <string name="budgets_notif_reached_100_title">100%% of %1$s Budget Reached</string>
+    <string name="budgets_notif_exceeded_title">%1$s Budget Exceeded</string>
+    <string name="budgets_notif_body">You have spent %1$s out of your %2$s limit (%3$d%%).</string>
+    <string name="budgets_enable_notifications">Enable Budget Notifications</string>
+
+    <!-- Categories -->
+    <string name="categories_title">Manage Categories</string>
+    <string name="categories_add">Add Custom Category</string>
+    <string name="categories_edit">Edit Category</string>
+    <string name="categories_name_label">Category Name</string>
+    <string name="categories_pick_icon">Choose Icon</string>
+    <string name="categories_pick_color">Choose Color</string>
+    <string name="categories_default_badge">Default</string>
+    <string name="categories_custom_badge">Custom</string>
+    <string name="categories_delete_blocked">Default categories cannot be deleted, or reassign transactions first.</string>
+    <string name="categories_in_use_reassigned">Category removed and existing transactions kept safely.</string>
+
+    <!-- Default Category Names -->
+    <string name="cat_food">Food</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_transportation">Transportation</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_bills">Bills</string>
+    <string name="cat_health">Health</string>
+    <string name="cat_travel">Travel</string>
+    <string name="cat_other_expense">Other</string>
+    <string name="cat_salary">Salary</string>
+    <string name="cat_business">Business</string>
+    <string name="cat_freelance">Freelance</string>
+    <string name="cat_allowance">Allowance</string>
+    <string name="cat_gift">Gift</string>
+    <string name="cat_other_income">Other</string>
+
+    <!-- Recurring Transactions -->
+    <string name="recurring_title">Recurring Transactions</string>
+    <string name="recurring_add">Add Recurring Rule</string>
+    <string name="recurring_edit">Edit Recurring Rule</string>
+    <string name="recurring_frequency">Frequency</string>
+    <string name="recurring_freq_daily">Daily</string>
+    <string name="recurring_freq_weekly">Weekly</string>
+    <string name="recurring_freq_monthly">Monthly</string>
+    <string name="recurring_freq_custom">Custom Days</string>
+    <string name="recurring_interval_days">Every N Days</string>
+    <string name="recurring_start_date">Next Due Date</string>
+    <string name="recurring_paused">Paused</string>
+    <string name="recurring_active">Active</string>
+    <string name="recurring_next_due">Next: %1$s</string>
+    <string name="recurring_every_n_days">Every %1$d days</string>
+    <string name="recurring_empty_title">No recurring rules yet</string>
+    <string name="recurring_empty_desc">Automate rent, salary, subscriptions, or allowances offline without duplicates.</string>
+    <string name="recurring_run_now">Process Due Rules Now</string>
+    <string name="recurring_processed_msg">Checked recurring rules (%1$d new entries generated)</string>
+    <string name="recurring_pattern_label">Pattern: %1$s</string>
+    <string name="recurring_end_date_optional">End Date (Optional)</string>
+    <string name="recurring_no_end_date">No end date</string>
+    <string name="recurring_end_date_label">Ends: %1$s</string>
+    <string name="recurring_last_generated">Last run: %1$s</string>
+    <string name="recurring_summary_scheduled">%1$d scheduled • %2$d active • %3$d paused</string>
+    <string name="recurring_delete_confirm_title">Delete Recurrence Rule?</string>
+    <string name="recurring_delete_confirm_msg">Past transactions already created remain in your history. No future entries will be scheduled.</string>
+    <string name="recurring_rule_saved_msg">Recurring rule saved</string>
+    <string name="recurring_rule_deleted_msg">Recurring rule deleted</string>
+    <string name="recurring_error_missing_title">Please enter a recurring transaction title.</string>
+    <string name="recurring_error_invalid_interval">Enter an interval of at least 1 day.</string>
+    <string name="recurring_error_invalid_end_date">End date must be on or after the next due date.</string>
+    <string name="recurring_filter_empty_title">No matching recurring rules</string>
+    <string name="recurring_filter_empty_desc">Switch filters or add a new recurring rule.</string>
+    <string name="tx_not_found_error">This transaction could not be found or was already deleted.</string>
+    <string name="history_export_data">Export Data</string>
+    <string name="history_export_json">Export JSON</string>
+    <string name="history_export_json_desc">Full backup for MY MONEY restore</string>
+    <string name="history_export_csv">Export CSV</string>
+    <string name="history_export_csv_desc">Spreadsheet table for Excel &amp; Sheets</string>
+    <string name="history_import_json">Import JSON</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance &amp; Language</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_lang_system">Follow System</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_km">ភាសាខ្មែរ (Khmer)</string>
+    <string name="settings_section_currency">Currency &amp; Exchange Rate</string>
+    <string name="settings_preferred_currency">Preferred Display Currency</string>
+    <string name="settings_exchange_rate_label">Manual Exchange Rate (1 USD to KHR)</string>
+    <string name="settings_combine_currencies">Convert &amp; Combine Currencies</string>
+    <string name="settings_combine_currencies_desc">When off, USD and KHR totals stay strictly separate.</string>
+    <string name="settings_section_management">Organization &amp; Automation</string>
+    <string name="settings_manage_categories">Manage Categories</string>
+    <string name="settings_manage_recurring">Recurring Transactions</string>
+    <string name="settings_manage_budgets">Monthly Budgets</string>
+    <string name="settings_budget_notifications">Budget Alert Notifications</string>
+    <string name="settings_budget_notifications_desc" formatted="false">Notify when category spending reaches 80% or 100% of its monthly budget.</string>
+    <string name="settings_notif_permission_needed">Notification permission is turned off. Grant permission to receive alerts.</string>
+    <string name="settings_notif_grant_permission">Allow</string>
+    <string name="settings_section_data">Backup &amp; Restore</string>
+    <string name="settings_backup_json">Export JSON Backup</string>
+    <string name="settings_backup_json_desc">Save all transactions, categories, budgets, and rules to a file.</string>
+    <string name="settings_restore_json">Restore from JSON Backup</string>
+    <string name="settings_restore_json_desc">Import a MY MONEY backup file with conflict handling.</string>
+    <string name="settings_export_csv">Export Transactions (CSV)</string>
+    <string name="settings_export_csv_desc">Download a spreadsheet-ready report of all transactions.</string>
+    <string name="settings_section_about">About MY MONEY</string>
+    <string name="settings_about_desc">100% offline-first personal finance tracker built with privacy, precision, and English/Khmer support.</string>
+    <string name="settings_version_label">Version %1$s</string>
+    <string name="settings_replay_onboarding">View Onboarding Guide</string>
+
+    <!-- Backup & Restore Dialogs -->
+    <string name="backup_success_msg">Backup saved successfully.</string>
+    <string name="export_csv_success_msg">CSV report exported successfully.</string>
+    <string name="backup_error_msg">Backup failed: %1$s</string>
+    <string name="restore_conflict_title">Restore Backup</string>
+    <string name="restore_conflict_summary">Backup contains %1$d transactions, %2$d categories, %3$d budgets, and %4$d recurring rules. How should conflicts be handled?</string>
+    <string name="restore_mode_merge">Merge &amp; Skip Duplicates</string>
+    <string name="restore_mode_replace">Replace Existing Data</string>
+    <string name="restore_success_msg">Restored %1$d transactions, %2$d categories, %3$d budgets, and %4$d rules.</string>
+    <string name="restore_invalid_file">Selected file is not a valid MY MONEY backup.</string>
+
+    <!-- Receipt Scanner (ML Kit OCR) -->
+    <string name="tx_scan_receipt">Scan Receipt</string>
+    <string name="receipt_scanner_title">Scan Receipt</string>
+    <string name="receipt_scanner_subtitle">Capture a receipt or choose a photo to extract amount and date automatically.</string>
+    <string name="receipt_camera_permission_title">Camera Access Needed</string>
+    <string name="receipt_camera_permission_desc">Allow camera access to scan printed receipts directly, or choose an existing receipt photo from your library.</string>
+    <string name="receipt_allow_camera">Allow Camera</string>
+    <string name="receipt_pick_photo">Choose Photo</string>
+    <string name="receipt_capture_scan">Capture &amp; Scan</string>
+    <string name="receipt_scanning_progress">Recognizing receipt text…</string>
+    <string name="receipt_scan_hint">Align receipt total and date inside the frame</string>
+    <string name="receipt_result_title">Extracted Receipt Details</string>
+    <string name="receipt_detected_amount">Amount</string>
+    <string name="receipt_detected_date">Date</string>
+    <string name="receipt_detected_merchant">Merchant</string>
+    <string name="receipt_not_detected">Not detected</string>
+    <string name="receipt_apply_details">Apply to Transaction</string>
+    <string name="receipt_retake">Scan Again</string>
+    <string name="receipt_no_camera_available">Camera preview unavailable on this device. You can still choose a receipt photo below.</string>
+    <string name="receipt_scan_failed">Could not recognize text from that receipt. Try a clearer image.</string>
+    <string name="receipt_applied_msg">Receipt details applied</string>
+
+    <!-- Biometric Authentication Lock -->
+    <string name="biometric_lock_title">MY MONEY Locked</string>
+    <string name="biometric_lock_subtitle">Use your fingerprint, face lock, or device credential to access your financial data.</string>
+    <string name="biometric_unlock_button">Unlock MY MONEY</string>
+    <string name="biometric_prompt_title">Unlock MY MONEY</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to access your financial records</string>
+    <string name="biometric_prompt_enable_subtitle">Verify your identity to enable App Lock</string>
+    <string name="biometric_prompt_disable_subtitle">Verify your identity to turn off App Lock</string>
+    <string name="biometric_prompt_cancel">Cancel</string>
+    <string name="biometric_not_enrolled">No fingerprint, face lock, or screen lock is set up on this device.</string>
+    <string name="biometric_unavailable">Biometric authentication is not available on this device.</string>
+    <string name="biometric_auth_failed">Authentication canceled or failed.</string>
+    <string name="settings_biometric_lock">Biometric App Lock</string>
+    <string name="settings_biometric_lock_desc">Require fingerprint, face lock, or device PIN when opening MY MONEY.</string>
+
+    <!-- Savings Goals -->
+    <string name="savings_goals_title">Savings Goals</string>
+    <string name="savings_goals_add">New Goal</string>
+    <string name="savings_goals_edit">Edit Goal</string>
+    <string name="savings_goals_name_label">Goal Name (e.g. Emergency Fund, Trip)</string>
+    <string name="savings_goals_target_label">Target Amount</string>
+    <string name="savings_goals_saved_label">Saved So Far</string>
+    <string name="savings_goals_note_label">Note (Optional)</string>
+    <string name="savings_goals_icon_label">Goal Icon</string>
+    <string name="savings_goals_target_date_optional">Target Date (Optional)</string>
+    <string name="savings_goals_set_date">Pick Date</string>
+    <string name="savings_goals_clear_date">Clear</string>
+    <string name="savings_goals_no_target_date">No target date</string>
+    <string name="savings_goals_due_date">Target: %1$s</string>
+    <string name="savings_goals_contribute">Add Savings</string>
+    <string name="savings_goals_withdraw">Withdraw</string>
+    <string name="savings_goals_quick_add">+ Add</string>
+    <string name="savings_goals_adjust_title">Update Savings: %1$s</string>
+    <string name="savings_goals_amount_label">Amount</string>
+    <string name="savings_goals_completed">Goal Reached</string>
+    <string name="savings_goals_active">In Progress</string>
+    <string name="savings_goals_filter_all">All</string>
+    <string name="savings_goals_filter_active">Active</string>
+    <string name="savings_goals_filter_completed">Completed</string>
+    <string name="savings_goals_remaining">%1$s left</string>
+    <string name="savings_goals_progress_of">%1$s of %2$s</string>
+    <string name="savings_goals_percent_reached">%1$d%%</string>
+    <string name="savings_goals_empty_title">No savings goals yet</string>
+    <string name="savings_goals_empty_desc">Set target amounts for an emergency fund, new phone, trip, or upcoming event.</string>
+    <string name="savings_goals_dashboard_empty">No savings goals yet. Tap to set a target for an item or future event.</string>
+    <string name="savings_goals_delete_confirm_title">Delete savings goal?</string>
+    <string name="savings_goals_delete_confirm_msg">This removes the savings goal and its tracked progress.</string>
+    <string name="savings_goals_manage">Manage</string>
+    <string name="savings_goals_summary_counts">%1$d active • %2$d completed</string>
+    <string name="savings_goals_invalid_input">Please enter a valid goal name and target amount.</string>
+    <string name="settings_manage_savings_goals">Manage Savings Goals</string>
+
+    <!-- Currency Converter -->
+    <string name="converter_title">Currency Converter</string>
+    <string name="converter_subtitle">USD &amp; Cambodian Riel (KHR)</string>
+    <string name="converter_live_rate_badge">LIVE</string>
+    <string name="converter_cached_rate_badge">CACHED</string>
+    <string name="converter_manual_rate_badge">MANUAL</string>
+    <string name="converter_default_rate_badge">DEFAULT</string>
+    <string name="converter_refresh_rate">Refresh live rate</string>
+    <string name="converter_updated_just_now">Updated just now</string>
+    <string name="converter_updated_at">Updated %1$s</string>
+    <string name="converter_from_label">Amount to Convert</string>
+    <string name="converter_to_label">Converted Result</string>
+    <string name="converter_swap_currencies">Swap currencies</string>
+    <string name="converter_copy_result">Copy converted amount</string>
+    <string name="converter_copied_msg">Copied %1$s</string>
+    <string name="converter_offline_msg">Offline: showing your last saved rate.</string>
+    <string name="converter_rate_updated_msg">Live rate updated successfully.</string>
+    <string name="converter_formatting_title">Custom Formatting Rules</string>
+    <string name="converter_formatting_subtitle">Customize how USD and KHR values appear.</string>
+    <string name="converter_symbol_style">Currency Label Style</string>
+    <string name="converter_style_symbol">$ / ៛</string>
+    <string name="converter_style_iso">USD / KHR</string>
+    <string name="converter_style_khmer">ដុល្លារ / រៀល</string>
+    <string name="converter_style_none">None</string>
+    <string name="converter_symbol_position">Label Position</string>
+    <string name="converter_pos_leading">Before</string>
+    <string name="converter_pos_trailing">After</string>
+    <string name="converter_khr_rounding">KHR Cash Rounding</string>
+    <string name="converter_round_exact">Exact</string>
+    <string name="converter_round_100">100 ៛</string>
+    <string name="converter_round_500">500 ៛</string>
+    <string name="converter_round_1000">1,000 ៛</string>
+    <string name="converter_usd_decimals">USD Decimal Places</string>
+    <string name="converter_grouping_toggle">Thousands Separator</string>
+    <string name="converter_grouping_desc">Insert commas between every three digits.</string>
+    <string name="converter_khmer_digits_toggle">Khmer Numerals (០–៩)</string>
+    <string name="converter_khmer_digits_desc">Display converted amounts using Khmer script digits.</string>
+    <string name="converter_plus_sign_toggle">Show Plus Sign (+)</string>
+    <string name="converter_plus_sign_desc">Prefix positive amounts with a plus sign.</string>
+    <string name="converter_auto_sync_toggle">Auto-Update Live Rate</string>
+    <string name="converter_auto_sync_desc">Fetch fresh USD/KHR rates automatically when stale.</string>
+    <string name="converter_manual_rate_label">Custom Override (1 USD → KHR)</string>
+    <string name="converter_manual_rate_invalid">Enter a valid rate between 1 and 1,000,000.</string>
+    <string name="converter_apply_rate">Apply</string>
+    <string name="converter_rate_saved_msg">Custom exchange rate applied.</string>
+    <string name="converter_quick_table_title">Quick Conversion Table</string>
+    <string name="converter_quick_table_desc">Tap any row to load that amount.</string>
+    <string name="settings_open_converter">USD ↔ KHR Currency Converter</string>
+    <string name="settings_open_converter_desc">Live rates, cash rounding, and custom formatting rules.</string>
+
+    <!-- Wallets & Transfers -->
+    <string name="wallets_title">Wallets &amp; Accounts</string>
+    <string name="wallets_add">New Wallet</string>
+    <string name="wallets_edit">Edit Wallet</string>
+    <string name="wallets_unknown">Deleted Wallet</string>
+    <string name="wallet_cash_usd">Cash USD</string>
+    <string name="wallet_cash_khr">Cash KHR</string>
+    <string name="wallet_bank">Bank</string>
+    <string name="wallet_mobile">Mobile Wallet</string>
+    <string name="wallet_type_cash">Cash</string>
+    <string name="wallet_type_bank">Bank</string>
+    <string name="wallet_type_mobile">Mobile</string>
+    <string name="wallet_type_card">Card</string>
+    <string name="wallet_type_other">Other</string>
+    <string name="wallets_name_label">Wallet Name</string>
+    <string name="wallets_type_label">Account Type</string>
+    <string name="wallets_currency_label">Currency</string>
+    <string name="wallets_initial_balance_label">Opening Balance</string>
+    <string name="wallets_icon_label">Icon</string>
+    <string name="wallets_total_across">Total Across Wallets</string>
+    <string name="wallets_count_label">%1$d wallets</string>
+    <string name="wallets_activity_counts">%1$d tx • %2$d transfers</string>
+    <string name="wallets_saved_msg">Wallet saved</string>
+    <string name="wallets_deleted_msg">Wallet deleted. Records moved to default wallet.</string>
+    <string name="wallets_delete_last_blocked">At least one wallet is required.</string>
+    <string name="wallets_delete_confirm_title">Delete wallet?</string>
+    <string name="wallets_delete_confirm_msg">Existing transactions and transfers linked to %1$s will be moved to your default wallet.</string>
+    <string name="wallets_empty_title">No wallets yet</string>
+    <string name="wallets_empty_desc">Add a cash, bank, or mobile wallet to track balances separately.</string>
+    <string name="wallets_need_two_transfer">Create at least two wallets to make a transfer.</string>
+    <string name="wallets_manage">Manage</string>
+    <string name="home_wallets_title">Wallets</string>
+    <string name="home_transfer_action">Transfer</string>
+    <string name="tx_field_wallet">Wallet / Account</string>
+    <string name="settings_manage_wallets">Manage Wallets &amp; Accounts</string>
+    <string name="settings_manage_wallets_desc">Cash, bank, mobile wallets, and cross-currency transfers.</string>
+
+    <!-- Transfers -->
+    <string name="transfer_title">Transfer Between Wallets</string>
+    <string name="transfer_action">Transfer</string>
+    <string name="transfer_from_label">From Wallet</string>
+    <string name="transfer_to_label">To Wallet</string>
+    <string name="transfer_amount_label">Amount to Send</string>
+    <string name="transfer_received_label">Amount Received</string>
+    <string name="transfer_rate_label">Exchange Rate (1 USD → KHR)</string>
+    <string name="transfer_manual_override">Override converted amount</string>
+    <string name="transfer_auto_rate_hint">Auto-converted at 1 USD = %1$s ៛</string>
+    <string name="transfer_note_label">Note (Optional)</string>
+    <string name="transfer_recent_title">Recent Transfers</string>
+    <string name="transfer_empty_title">No transfers yet</string>
+    <string name="transfer_empty_desc">Move funds between cash, bank, and mobile wallets with automatic USD/KHR conversion.</string>
+    <string name="transfer_saved_msg">Transfer recorded</string>
+    <string name="transfer_deleted_msg">Transfer removed</string>
+    <string name="transfer_error_invalid">Select two different wallets and enter valid positive amounts.</string>
+    <string name="transfer_delete_confirm_title">Delete transfer?</string>
+    <string name="transfer_delete_confirm_msg">This removes the transfer record and updates both wallet balances.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MY MONEY",
+  "description": "Offline-first personal finance and expense tracker with USD & KHR multi-currency support, budgets, recurring entries, and Khmer & English localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

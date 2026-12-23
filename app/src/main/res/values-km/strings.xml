@@ -1,0 +1,438 @@
+<resources>
+    <string name="app_name">MY MONEY</string>
+    <string name="app_tagline">ការគ្រប់គ្រងហិរញ្ញវត្ថុផ្ទាល់ខ្លួន ដោយឯកជនភាព និងគ្មានអ៊ីនធឺណិត។</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ទំព័រដើម</string>
+    <string name="nav_history">ប្រវត្តិ</string>
+    <string name="nav_add">បន្ថែម</string>
+    <string name="nav_statistics">ស្ថិតិ</string>
+    <string name="nav_settings">ការកំណត់</string>
+
+    <!-- Common -->
+    <string name="action_save">រក្សាទុក</string>
+    <string name="action_cancel">បោះបង់</string>
+    <string name="action_delete">លុប</string>
+    <string name="action_edit">កែសម្រួល</string>
+    <string name="action_close">បិទ</string>
+    <string name="action_skip">រំលង</string>
+    <string name="action_next">បន្ទាប់</string>
+    <string name="action_get_started">ចាប់ផ្តើម</string>
+    <string name="action_back">ត្រឡប់</string>
+    <string name="action_confirm">បញ្ជាក់</string>
+    <string name="action_add">បន្ថែម</string>
+    <string name="action_clear">សម្អាត</string>
+    <string name="label_all">ទាំងអស់</string>
+    <string name="label_income">ចំណូល</string>
+    <string name="label_expense">ចំណាយ</string>
+    <string name="label_currency_usd">ដុល្លារ ($)</string>
+    <string name="label_currency_khr">រៀល (៛)</string>
+    <string name="label_none">គ្មាន</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">កត់ត្រាប្រាក់ដុល្លារ និងប្រាក់រៀល</string>
+    <string name="onboarding_desc_1">កត់ត្រាចំណូល និងចំណាយប្រចាំថ្ងៃបានយ៉ាងរហ័ស ដោយរក្សាការគណនា USD ($) និងប្រាក់រៀល (៛) ដាច់ដោយឡែកពីគ្នា។</string>
+    <string name="onboarding_title_2">ក្រាហ្វិកច្បាស់លាស់ និងកញ្ចប់ថវិកា</string>
+    <string name="onboarding_desc_2">តាមដានការចំណាយតាមប្រភេទជាមួយដ្យាក្រាមមូល ស្ថិតិប្រចាំខែ និងការជូនដំណឹងថវិកា ដោយដំណើរការ 100% គ្មានអ៊ីនធឺណិត។</string>
+    <string name="onboarding_title_3">កំណត់ MY MONEY តាមបំណង</string>
+    <string name="onboarding_desc_3">ជ្រើសរើសភាសា និងរូបិយប័ណ្ណចាប់ផ្តើមរបស់អ្នក។ អ្នកអាចផ្លាស់ប្តូរវាបានគ្រប់ពេលក្នុងការកំណត់។</string>
+    <string name="onboarding_pick_language">ភាសា</string>
+    <string name="onboarding_pick_currency">រូបិយប័ណ្ណបង្ហាញលំនាំដើម</string>
+    <string name="onboarding_step_indicator">ជំហានទី %1$d នៃ %2$d</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_total_balance">សមតុល្យសរុប</string>
+    <string name="home_total_income">ចំណូលសរុប</string>
+    <string name="home_total_expenses">ចំណាយសរុប</string>
+    <string name="home_monthly_overview">ទិដ្ឋភាពហិរញ្ញវត្ថុប្រចាំខែ</string>
+    <string name="home_quick_add_income">បន្ថែមចំណូល</string>
+    <string name="home_quick_add_expense">បន្ថែមចំណាយ</string>
+    <string name="home_spending_by_category">ការចំណាយតាមប្រភេទ</string>
+    <string name="home_recent_transactions">ប្រតិបត្តិការថ្មីៗ</string>
+    <string name="home_view_all">មើលទាំងអស់</string>
+    <string name="home_no_transactions_title">មិនទាន់មានប្រតិបត្តិការក្នុងខែនេះទេ</string>
+    <string name="home_no_transactions_desc">ចុច បន្ថែមចំណូល ឬ បន្ថែមចំណាយ ដើម្បីកត់ត្រាដំបូងរបស់អ្នក។</string>
+    <string name="home_no_expenses_chart">មិនទាន់មានការចំណាយសម្រាប់ %1$s នៅឡើយទេ។</string>
+    <string name="home_converted_note">ប្តូរប្រាក់តាមអត្រា 1 USD = %1$s ៛</string>
+    <string name="home_separate_currencies_note">រូបិយប័ណ្ណត្រូវបានគណនាដាច់ដោយឡែក</string>
+    <string name="home_tap_slice_hint">ចុចលើផ្នែកណាមួយដើម្បីមើលព័ត៌មានលម្អិត</string>
+    <string name="home_budget_alerts_title">ការជូនដំណឹងថវិកា</string>
+    <string name="home_manage_budgets">ថវិកា</string>
+    <string name="home_recurring_shortcut">ដដែលៗ</string>
+    <string name="home_current_budget_status">ស្ថានភាពថវិកាបច្ចុប្បន្ន</string>
+    <string name="home_no_budgets_yet">មិនទាន់មានថវិកាសម្រាប់ខែនេះទេ។ ចុចដើម្បីបង្កើត។</string>
+    <string name="home_expense_trend_title">និន្នាការចំណាយប្រចាំខែ</string>
+    <string name="home_trend_6_months">៦ ខែ</string>
+    <string name="home_trend_daily">ប្រចាំថ្ងៃ</string>
+    <string name="home_trend_peak_month">ខ្ពស់បំផុត៖ %1$s (%2$s)</string>
+    <string name="home_trend_tap_hint">ចុចលើចំណុចដើម្បីមើលចំណាយប្រចាំខែ</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="tx_add_title">បន្ថែមប្រតិបត្តិការ</string>
+    <string name="tx_edit_title">កែសម្រួលប្រតិបត្តិការ</string>
+    <string name="tx_field_amount">ចំនួនទឹកប្រាក់</string>
+    <string name="tx_field_title">ចំណងជើង / ការពិពណ៌នា</string>
+    <string name="tx_field_title_hint">ឧ. កាហ្វេពេលព្រឹក, ប្រាក់ខែប្រចាំខែ</string>
+    <string name="tx_field_category">ប្រភេទ</string>
+    <string name="tx_field_date">កាលបរិច្ឆេទ</string>
+    <string name="tx_field_currency">រូបិយប័ណ្ណ</string>
+    <string name="tx_field_note">កំណត់ចំណាំ (ស្រេចចិត្ត)</string>
+    <string name="tx_field_note_hint">បន្ថែមព័ត៌មានលម្អិត ឬវិក្កយបត្រ</string>
+    <string name="tx_add_custom_category">បង្កើតប្រភេទថ្មី</string>
+    <string name="tx_delete_confirm_title">លុបប្រតិបត្តិការ?</string>
+    <string name="tx_delete_confirm_msg">ប្រតិបត្តិការនេះនឹងត្រូវបានលុបចេញជាអចិន្ត្រៃយ៍ពីទិន្នន័យរបស់អ្នក។</string>
+    <string name="tx_error_invalid_amount">សូមបញ្ចូលចំនួនទឹកប្រាក់ត្រឹមត្រូវលើសពីសូន្យ។</string>
+    <string name="tx_error_missing_category">សូមជ្រើសរើសប្រភេទ។</string>
+    <string name="tx_error_missing_title">សូមបញ្ចូលចំណងជើងប្រតិបត្តិការ។</string>
+    <string name="tx_saved_msg">បានរក្សាទុកប្រតិបត្តិការ</string>
+    <string name="tx_deleted_msg">បានលុបប្រតិបត្តិការ</string>
+
+    <!-- Transaction History -->
+    <string name="history_title">ប្រវត្តិប្រតិបត្តិការ</string>
+    <string name="history_search_hint">ស្វែងរកតាមកំណត់ចំណាំ ប្រភេទ ឬចំណងជើង…</string>
+    <string name="history_filter_all_categories">ប្រភេទទាំងអស់</string>
+    <string name="history_filter_all_dates">កាលបរិច្ឆេទទាំងអស់</string>
+    <string name="history_filter_this_month">ខែនេះ</string>
+    <string name="history_filter_last_7_days">៧ ថ្ងៃចុងក្រោយ</string>
+    <string name="history_filter_custom_date">រើសថ្ងៃ</string>
+    <string name="history_empty_title">រកមិនឃើញប្រតិបត្តិការទេ</string>
+    <string name="history_empty_desc">សាកល្បងសម្អាតតម្រង ឬបន្ថែមប្រតិបត្តិការថ្មី។</string>
+    <string name="history_count_label">ប្រតិបត្តិការចំនួន %1$d</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">ស្ថិតិប្រចាំខែ</string>
+    <string name="stats_net_savings">ប្រាក់សន្សំសុទ្ធ</string>
+    <string name="stats_savings_rate">អត្រាសន្សំ</string>
+    <string name="stats_prev_month_comparison">ធៀបនឹងខែមុន</string>
+    <string name="stats_income_vs_expense">ចំណូល ធៀបនឹង ចំណាយ (៦ ខែ)</string>
+    <string name="stats_spending_trend">និន្នាការចំណាយប្រចាំថ្ងៃ</string>
+    <string name="stats_category_breakdown">ការវិភាគតាមប្រភេទ</string>
+    <string name="stats_no_change">ដូចខែមុន</string>
+    <string name="stats_no_prev_data">គ្មានទិន្នន័យខែមុន</string>
+    <string name="stats_empty_desc">កត់ត្រាប្រតិបត្តិការក្នុងខែនេះ ដើម្បីមើលរបាយការណ៍ចំណូល ចំណាយ និងនិន្នាការ។</string>
+
+    <!-- Budgets -->
+    <string name="budgets_title">ការគ្រប់គ្រងថវិកា</string>
+    <string name="budgets_add">បង្កើតថវិកា</string>
+    <string name="budgets_edit">កែសម្រួលថវិកា</string>
+    <string name="budgets_overall_monthly">ថវិកាប្រចាំខែសរុប</string>
+    <string name="budgets_category_label">ប្រភេទ (ទទេសម្រាប់ថវិកាសរុប)</string>
+    <string name="budgets_limit_label">កម្រិតថវិកាប្រចាំខែ</string>
+    <string name="budgets_threshold_label">កម្រិតជូនដំណឹង (%)</string>
+    <string name="budgets_spent_of">បានចំណាយ %1$s ក្នុង %2$s</string>
+    <string name="budgets_remaining">នៅសល់ %1$s</string>
+    <string name="budgets_over_by">លើសកំណត់ %1$s</string>
+    <string name="budgets_status_safe">ស្ថិតក្នុងកម្រិត</string>
+    <string name="budgets_status_approaching">ជិតដល់កម្រិត</string>
+    <string name="budgets_status_exceeded">លើសថវិកា</string>
+    <string name="budgets_empty_title">មិនទាន់មានថវិកាសម្រាប់ខែនេះទេ</string>
+    <string name="budgets_empty_desc">កំណត់ថវិកាប្រចាំខែសរុប ឬតាមប្រភេទ ដើម្បីគ្រប់គ្រងការចំណាយរបស់អ្នក។</string>
+    <string name="budgets_delete_confirm_title">លុបថវិកា?</string>
+    <string name="budgets_delete_confirm_msg">តើអ្នកចង់លុបកម្រិតថវិកាប្រចាំខែនេះមែនទេ?</string>
+    <string name="budgets_notif_channel_name">ការជូនដំណឹងថវិកា</string>
+    <string name="budgets_notif_channel_desc">ជូនដំណឹងនៅពេលការចំណាយជិតដល់ ឬលើសកម្រិតថវិកា។</string>
+    <string name="budgets_notif_approaching_title">ជិតដល់កម្រិតថវិកា %1$s</string>
+    <string name="budgets_notif_reached_100_title">បានដល់ 100%% នៃថវិកា %1$s</string>
+    <string name="budgets_notif_exceeded_title">លើសកម្រិតថវិកា %1$s</string>
+    <string name="budgets_notif_body">អ្នកបានចំណាយ %1$s ក្នុងកម្រិត %2$s (%3$d%%)។</string>
+    <string name="budgets_enable_notifications">បើកការជូនដំណឹងថវិកា</string>
+
+    <!-- Categories -->
+    <string name="categories_title">គ្រប់គ្រងប្រភេទ</string>
+    <string name="categories_add">បន្ថែមប្រភេទផ្ទាល់ខ្លួន</string>
+    <string name="categories_edit">កែសម្រួលប្រភេទ</string>
+    <string name="categories_name_label">ឈ្មោះប្រភេទ</string>
+    <string name="categories_pick_icon">ជ្រើសរើសរូបតំណាង</string>
+    <string name="categories_pick_color">ជ្រើសរើសពណ៌</string>
+    <string name="categories_default_badge">លំនាំដើម</string>
+    <string name="categories_custom_badge">ផ្ទាល់ខ្លួន</string>
+    <string name="categories_delete_blocked">មិនអាចលុបប្រភេទលំនាំដើមបានទេ។</string>
+    <string name="categories_in_use_reassigned">បានលុបប្រភេទ ហើយរក្សាប្រតិបត្តិការចាស់ៗដោយសុវត្ថិភាព។</string>
+
+    <!-- Default Category Names -->
+    <string name="cat_food">អាហារ</string>
+    <string name="cat_shopping">ទិញទំនិញ</string>
+    <string name="cat_transportation">ការធ្វើដំណើរ</string>
+    <string name="cat_entertainment">កម្សាន្ត</string>
+    <string name="cat_education">ការអប់រំ</string>
+    <string name="cat_bills">វិក្កយបត្រ</string>
+    <string name="cat_health">សុខភាព</string>
+    <string name="cat_travel">ទេសចរណ៍</string>
+    <string name="cat_other_expense">ផ្សេងៗ</string>
+    <string name="cat_salary">ប្រាក់ខែ</string>
+    <string name="cat_business">អាជីវកម្ម</string>
+    <string name="cat_freelance">ការងារឯករាជ្យ</string>
+    <string name="cat_allowance">ប្រាក់ឧបត្ថម្ភ</string>
+    <string name="cat_gift">អំណោយ</string>
+    <string name="cat_other_income">ផ្សេងៗ</string>
+
+    <!-- Recurring Transactions -->
+    <string name="recurring_title">ប្រតិបត្តិការកើតឡើងដដែលៗ</string>
+    <string name="recurring_add">បន្ថែមប្រតិបត្តិការដដែលៗ</string>
+    <string name="recurring_edit">កែសម្រួលប្រតិបត្តិការដដែលៗ</string>
+    <string name="recurring_frequency">ភាពញឹកញាប់</string>
+    <string name="recurring_freq_daily">ប្រចាំថ្ងៃ</string>
+    <string name="recurring_freq_weekly">ប្រចាំសប្តាហ៍</string>
+    <string name="recurring_freq_monthly">ប្រចាំខែ</string>
+    <string name="recurring_freq_custom">កំណត់ចំនួនថ្ងៃ</string>
+    <string name="recurring_interval_days">រៀងរាល់ N ថ្ងៃ</string>
+    <string name="recurring_start_date">កាលបរិច្ឆេទបន្ទាប់</string>
+    <string name="recurring_paused">បានផ្អាក</string>
+    <string name="recurring_active">កំពុងដំណើរការ</string>
+    <string name="recurring_next_due">បន្ទាប់៖ %1$s</string>
+    <string name="recurring_every_n_days">រៀងរាល់ %1$d ថ្ងៃ</string>
+    <string name="recurring_empty_title">មិនទាន់មានប្រតិបត្តិការដដែលៗទេ</string>
+    <string name="recurring_empty_desc">កត់ត្រាថ្លៃឈ្នួលផ្ទះ ប្រាក់ខែ ឬការជាវប្រចាំខែដោយស្វ័យប្រវត្តិ និងគ្មានទិន្នន័យស្ទួន។</string>
+    <string name="recurring_run_now">ដំណើរការឥឡូវនេះ</string>
+    <string name="recurring_processed_msg">បានពិនិត្យរួចរាល់ (បង្កើតប្រតិបត្តិការថ្មី %1$d)</string>
+    <string name="recurring_pattern_label">ទម្រង់៖ %1$s</string>
+    <string name="recurring_end_date_optional">ថ្ងៃបញ្ចប់ (ជាជម្រើស)</string>
+    <string name="recurring_no_end_date">គ្មានថ្ងៃបញ្ចប់</string>
+    <string name="recurring_end_date_label">បញ្ចប់៖ %1$s</string>
+    <string name="recurring_last_generated">ដំណើរការចុងក្រោយ៖ %1$s</string>
+    <string name="recurring_summary_scheduled">កំណត់ %1$d • កំពុងដំណើរការ %2$d • បានផ្អាក %3$d</string>
+    <string name="recurring_delete_confirm_title">លុបច្បាប់កើតឡើងដដែលៗ?</string>
+    <string name="recurring_delete_confirm_msg">ប្រតិបត្តិការចាស់ៗដែលបានបង្កើតរួចនឹងនៅតែរក្សាទុកក្នុងប្រវត្តិ។ ប្រតិបត្តិការនាពេលអនាគតនឹងលែងបង្កើតទៀត។</string>
+    <string name="recurring_rule_saved_msg">បានរក្សាទុកប្រតិបត្តិការដដែលៗ</string>
+    <string name="recurring_rule_deleted_msg">បានលុបប្រតិបត្តិការដដែលៗ</string>
+    <string name="recurring_error_missing_title">សូមបញ្ចូលចំណងជើងប្រតិបត្តិការដដែលៗ។</string>
+    <string name="recurring_error_invalid_interval">សូមបញ្ចូលចន្លោះពេលយ៉ាងតិច ១ ថ្ងៃ។</string>
+    <string name="recurring_error_invalid_end_date">ថ្ងៃបញ្ចប់ត្រូវតែនៅថ្ងៃ ឬក្រោយកាលបរិច្ឆេទបន្ទាប់។</string>
+    <string name="recurring_filter_empty_title">មិនមានប្រតិបត្តិការដដែលៗត្រូវតាមតម្រងទេ</string>
+    <string name="recurring_filter_empty_desc">សាកល្បងប្តូរតម្រង ឬបន្ថែមប្រតិបត្តិការដដែលៗថ្មី។</string>
+    <string name="tx_not_found_error">រកមិនឃើញប្រតិបត្តិការនេះទេ ឬត្រូវបានលុបរួចហើយ។</string>
+    <string name="history_export_data">នាំចេញទិន្នន័យ</string>
+    <string name="history_export_json">នាំចេញ JSON</string>
+    <string name="history_export_json_desc">ឯកសារបម្រុងទុកពេញលេញសម្រាប់ស្តារទិន្នន័យ</string>
+    <string name="history_export_csv">នាំចេញ CSV</string>
+    <string name="history_export_csv_desc">តារាងទិន្នន័យសម្រាប់ Excel និង Sheets</string>
+    <string name="history_import_json">នាំចូល JSON</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ការកំណត់</string>
+    <string name="settings_section_appearance">រូបរាង និងភាសា</string>
+    <string name="settings_theme_label">ផ្ទៃកម្មវិធី</string>
+    <string name="settings_theme_dark">ងងឹត</string>
+    <string name="settings_theme_light">ភ្លឺ</string>
+    <string name="settings_theme_system">តាមប្រព័ន្ធ</string>
+    <string name="settings_language_label">ភាសា</string>
+    <string name="settings_lang_system">តាមប្រព័ន្ធ</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_km">ភាសាខ្មែរ</string>
+    <string name="settings_section_currency">រូបិយប័ណ្ណ និងអត្រាប្តូរប្រាក់</string>
+    <string name="settings_preferred_currency">រូបិយប័ណ្ណបង្ហាញលំនាំដើម</string>
+    <string name="settings_exchange_rate_label">អត្រាប្តូរប្រាក់ (1 USD ទៅ KHR)</string>
+    <string name="settings_combine_currencies">បំប្លែង និងបូករួមរូបិយប័ណ្ណ</string>
+    <string name="settings_combine_currencies_desc">ពេលបិទ USD និង KHR នឹងត្រូវគណនាដាច់ដោយឡែក។</string>
+    <string name="settings_section_management">ការរៀបចំ និងស្វ័យប្រវត្តិកម្ម</string>
+    <string name="settings_manage_categories">គ្រប់គ្រងប្រភេទ</string>
+    <string name="settings_manage_recurring">ប្រតិបត្តិការកើតឡើងដដែលៗ</string>
+    <string name="settings_manage_budgets">ថវិកាប្រចាំខែ</string>
+    <string name="settings_budget_notifications">ការជូនដំណឹងកម្រិតថវិកា</string>
+    <string name="settings_budget_notifications_desc" formatted="false">ជូនដំណឹងពេលចំណាយតាមប្រភេទដល់ 80% ឬ 100% នៃថវិកាប្រចាំខែ។</string>
+    <string name="settings_notif_permission_needed">សិទ្ធិជូនដំណឹងត្រូវបានបិទ។ សូមអនុញ្ញាតដើម្បីទទួលការដាស់តឿន។</string>
+    <string name="settings_notif_grant_permission">អនុញ្ញាត</string>
+    <string name="settings_section_data">បម្រុងទុក និងស្តារទិន្នន័យ</string>
+    <string name="settings_backup_json">នាំចេញឯកសារបម្រុងទុក (JSON)</string>
+    <string name="settings_backup_json_desc">រក្សាទុកប្រតិបត្តិការ ប្រភេទ ថវិកា និងច្បាប់ដដែលៗទាំងអស់ទៅជាឯកសារ។</string>
+    <string name="settings_restore_json">ស្តារទិន្នន័យពីឯកសារ JSON</string>
+    <string name="settings_restore_json_desc">នាំចូលឯកសារបម្រុងទុក MY MONEY ដោយការពារទិន្នន័យជាន់គ្នា។</string>
+    <string name="settings_export_csv">នាំចេញរបាយការណ៍ (CSV)</string>
+    <string name="settings_export_csv_desc">ទាញយករបាយការណ៍ប្រតិបត្តិការទាំងអស់សម្រាប់តារាង។</string>
+    <string name="settings_section_about">អំពី MY MONEY</string>
+    <string name="settings_about_desc">កម្មវិធីគ្រប់គ្រងហិរញ្ញវត្ថុផ្ទាល់ខ្លួន 100% គ្មានអ៊ីនធឺណិត ជាមួយភាពជាក់លាក់ខ្ពស់ និងភាសាខ្មែរ/អង់គ្លេស។</string>
+    <string name="settings_version_label">កំណែ %1$s</string>
+    <string name="settings_replay_onboarding">មើលការណែនាំចាប់ផ្តើម</string>
+
+    <!-- Backup & Restore Dialogs -->
+    <string name="backup_success_msg">បានរក្សាទុកឯកសារបម្រុងទុកដោយជោគជ័យ។</string>
+    <string name="export_csv_success_msg">បាននាំចេញរបាយការណ៍ CSV ដោយជោគជ័យ។</string>
+    <string name="backup_error_msg">បរាជ័យក្នុងការបម្រុងទុក៖ %1$s</string>
+    <string name="restore_conflict_title">ស្តារទិន្នន័យបម្រុងទុក</string>
+    <string name="restore_conflict_summary">ឯកសារមានប្រតិបត្តិការ %1$d ប្រភេទ %2$d ថវិកា %3$d និងច្បាប់ដដែលៗ %4$d។ តើត្រូវដោះស្រាយទិន្នន័យយ៉ាងដូចម្តេច?</string>
+    <string name="restore_mode_merge">បញ្ចូលបន្ថែម និងរំលងទិន្នន័យស្ទួន</string>
+    <string name="restore_mode_replace">ជំនួសទិន្នន័យបច្ចុប្បន្នទាំងអស់</string>
+    <string name="restore_success_msg">បានស្តារប្រតិបត្តិការ %1$d ប្រភេទ %2$d ថវិកា %3$d និងច្បាប់ %4$d។</string>
+    <string name="restore_invalid_file">ឯកសារដែលបានជ្រើសរើសមិនមែនជាឯកសារបម្រុងទុក MY MONEY ត្រឹមត្រូវទេ។</string>
+
+    <!-- Receipt Scanner (ML Kit OCR) -->
+    <string name="tx_scan_receipt">ស្កេនវិក្កយបត្រ</string>
+    <string name="receipt_scanner_title">ស្កេនវិក្កយបត្រ</string>
+    <string name="receipt_scanner_subtitle">ថតវិក្កយបត្រ ឬជ្រើសរើសរូបភាព ដើម្បីទាញយកចំនួនទឹកប្រាក់ និងកាលបរិច្ឆេទដោយស្វ័យប្រវត្តិ។</string>
+    <string name="receipt_camera_permission_title">ត្រូវការសិទ្ធិប្រើកាមេរ៉ា</string>
+    <string name="receipt_camera_permission_desc">សូមអនុញ្ញាតប្រើកាមេរ៉ាដើម្បីស្កេនវិក្កយបត្រ ឬជ្រើសរើសរូបភាពវិក្កយបត្រពីឧបករណ៍។</string>
+    <string name="receipt_allow_camera">អនុញ្ញាតកាមេរ៉ា</string>
+    <string name="receipt_pick_photo">ជ្រើសរើសរូបភាព</string>
+    <string name="receipt_capture_scan">ថត និងស្កេន</string>
+    <string name="receipt_scanning_progress">កំពុងអានអក្សរពីវិក្កយបត្រ…</string>
+    <string name="receipt_scan_hint">តម្រង់ចំនួនទឹកប្រាក់សរុប និងថ្ងៃខែនៅក្នុងស៊ុម</string>
+    <string name="receipt_result_title">ព័ត៌មានដែលបានទាញយក</string>
+    <string name="receipt_detected_amount">ចំនួនទឹកប្រាក់</string>
+    <string name="receipt_detected_date">កាលបរិច្ឆេទ</string>
+    <string name="receipt_detected_merchant">ហាង / ចំណងជើង</string>
+    <string name="receipt_not_detected">រកមិនឃើញ</string>
+    <string name="receipt_apply_details">ប្រើព័ត៌មាននេះ</string>
+    <string name="receipt_retake">ស្កេនម្តងទៀត</string>
+    <string name="receipt_no_camera_available">មិនអាចបើកកាមេរ៉ានៅលើឧបករណ៍នេះបានទេ។ អ្នកនៅតែអាចជ្រើសរើសរូបភាពខាងក្រោមបាន។</string>
+    <string name="receipt_scan_failed">មិនអាចអានអក្សរពីវិក្កយបត្រនេះបានទេ។ សូមសាកល្បងរូបភាពច្បាស់ជាងនេះ។</string>
+    <string name="receipt_applied_msg">បានបំពេញព័ត៌មានវិក្កយបត្រ</string>
+
+    <!-- Biometric Authentication Lock -->
+    <string name="biometric_lock_title">MY MONEY ត្រូវបានចាក់សោ</string>
+    <string name="biometric_lock_subtitle">ប្រើស្នាមម្រាមដៃ មុខ ឬលេខសម្ងាត់ឧបករណ៍ដើម្បីចូលមើលទិន្នន័យហិរញ្ញវត្ថុ។</string>
+    <string name="biometric_unlock_button">ដោះសោ MY MONEY</string>
+    <string name="biometric_prompt_title">ដោះសោ MY MONEY</string>
+    <string name="biometric_prompt_subtitle">ផ្ទៀងផ្ទាត់អត្តសញ្ញាណដើម្បីចូលមើលទិន្នន័យហិរញ្ញវត្ថុ</string>
+    <string name="biometric_prompt_enable_subtitle">ផ្ទៀងផ្ទាត់អត្តសញ្ញាណដើម្បីបើកសោកម្មវិធី</string>
+    <string name="biometric_prompt_disable_subtitle">ផ្ទៀងផ្ទាត់អត្តសញ្ញាណដើម្បីបិទសោកម្មវិធី</string>
+    <string name="biometric_prompt_cancel">បោះបង់</string>
+    <string name="biometric_not_enrolled">ឧបករណ៍នេះមិនទាន់បានដំឡើងស្នាមម្រាមដៃ ស្កេនមុខ ឬសោអេក្រង់ទេ។</string>
+    <string name="biometric_unavailable">ឧបករណ៍នេះមិនគាំទ្រការផ្ទៀងផ្ទាត់ជីវមាត្រទេ។</string>
+    <string name="biometric_auth_failed">ការផ្ទៀងផ្ទាត់ត្រូវបានបោះបង់ ឬបរាជ័យ។</string>
+    <string name="settings_biometric_lock">ចាក់សោកម្មវិធីដោយជីវមាត្រ</string>
+    <string name="settings_biometric_lock_desc">ទាមទារស្នាមម្រាមដៃ ស្កេនមុខ ឬកូដឧបករណ៍ពេលបើក MY MONEY។</string>
+
+    <!-- Savings Goals -->
+    <string name="savings_goals_title">គោលដៅសន្សំប្រាក់</string>
+    <string name="savings_goals_add">គោលដៅថ្មី</string>
+    <string name="savings_goals_edit">កែសម្រួលគោលដៅ</string>
+    <string name="savings_goals_name_label">ឈ្មោះគោលដៅ (ឧ. មូលនិធិបន្ទាន់ ដំណើរកម្សាន្ត)</string>
+    <string name="savings_goals_target_label">ចំនួនទឹកប្រាក់គោលដៅ</string>
+    <string name="savings_goals_saved_label">ប្រាក់ដែលបានសន្សំរួច</string>
+    <string name="savings_goals_note_label">កំណត់ចំណាំ (ស្រេចចិត្ត)</string>
+    <string name="savings_goals_icon_label">រូបតំណាងគោលដៅ</string>
+    <string name="savings_goals_target_date_optional">កាលបរិច្ឆេទគោលដៅ (ស្រេចចិត្ត)</string>
+    <string name="savings_goals_set_date">ជ្រើសរើសថ្ងៃ</string>
+    <string name="savings_goals_clear_date">សម្អាត</string>
+    <string name="savings_goals_no_target_date">គ្មានកាលបរិច្ឆេទកំណត់</string>
+    <string name="savings_goals_due_date">គោលដៅ៖ %1$s</string>
+    <string name="savings_goals_contribute">បន្ថែមប្រាក់សន្សំ</string>
+    <string name="savings_goals_withdraw">ដកប្រាក់</string>
+    <string name="savings_goals_quick_add">+ បន្ថែម</string>
+    <string name="savings_goals_adjust_title">ធ្វើបច្ចុប្បន្នភាពប្រាក់សន្សំ៖ %1$s</string>
+    <string name="savings_goals_amount_label">ចំនួនទឹកប្រាក់</string>
+    <string name="savings_goals_completed">សម្រេចគោលដៅ</string>
+    <string name="savings_goals_active">កំពុងដំណើរការ</string>
+    <string name="savings_goals_filter_all">ទាំងអស់</string>
+    <string name="savings_goals_filter_active">សកម្ម</string>
+    <string name="savings_goals_filter_completed">បានសម្រេច</string>
+    <string name="savings_goals_remaining">នៅសល់ %1$s</string>
+    <string name="savings_goals_progress_of">%1$s ក្នុងចំណោម %2$s</string>
+    <string name="savings_goals_percent_reached">%1$d%%</string>
+    <string name="savings_goals_empty_title">មិនទាន់មានគោលដៅសន្សំនៅឡើយទេ</string>
+    <string name="savings_goals_empty_desc">កំណត់ចំនួនទឹកប្រាក់គោលដៅសម្រាប់មូលនិធិបន្ទាន់ ទូរស័ព្ទថ្មី ដំណើរកម្សាន្ត ឬព្រឹត្តិការណ៍នាពេលខាងមុខ។</string>
+    <string name="savings_goals_dashboard_empty">មិនទាន់មានគោលដៅសន្សំទេ។ ចុចដើម្បីកំណត់គោលដៅសម្រាប់របស់របរ ឬព្រឹត្តិការណ៍នាពេលអនាគត។</string>
+    <string name="savings_goals_delete_confirm_title">លុបគោលដៅសន្សំឬ?</string>
+    <string name="savings_goals_delete_confirm_msg">សកម្មភាពនេះនឹងលុបគោលដៅសន្សំ និងវឌ្ឍនភាពរបស់វា។</string>
+    <string name="savings_goals_manage">គ្រប់គ្រង</string>
+    <string name="savings_goals_summary_counts">សកម្ម %1$d • បានសម្រេច %2$d</string>
+    <string name="savings_goals_invalid_input">សូមបញ្ចូលឈ្មោះគោលដៅ និងចំនួនទឹកប្រាក់គោលដៅឱ្យបានត្រឹមត្រូវ។</string>
+    <string name="settings_manage_savings_goals">គ្រប់គ្រងគោលដៅសន្សំប្រាក់</string>
+
+    <!-- Currency Converter -->
+    <string name="converter_title">បំប្លែងរូបិយប័ណ្ណ</string>
+    <string name="converter_subtitle">ដុល្លារ (USD) និងរៀលខ្មែរ (KHR)</string>
+    <string name="converter_live_rate_badge">ផ្ទាល់</string>
+    <string name="converter_cached_rate_badge">រក្សាទុក</string>
+    <string name="converter_manual_rate_badge">កំណត់ផ្ទាល់</string>
+    <string name="converter_default_rate_badge">លំនាំដើម</string>
+    <string name="converter_refresh_rate">ធ្វើបច្ចុប្បន្នភាពអត្រាផ្ទាល់</string>
+    <string name="converter_updated_just_now">ទើបធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="converter_updated_at">ធ្វើបច្ចុប្បន្នភាព %1$s</string>
+    <string name="converter_from_label">ចំនួនទឹកប្រាក់ត្រូវបំប្លែង</string>
+    <string name="converter_to_label">លទ្ធផលបំប្លែង</string>
+    <string name="converter_swap_currencies">ប្តូរទិសដៅរូបិយប័ណ្ណ</string>
+    <string name="converter_copy_result">ចម្លងលទ្ធផល</string>
+    <string name="converter_copied_msg">បានចម្លង %1$s</string>
+    <string name="converter_offline_msg">គ្មានអ៊ីនធឺណិត៖ កំពុងបង្ហាញអត្រាដែលបានរក្សាទុកចុងក្រោយ។</string>
+    <string name="converter_rate_updated_msg">បានធ្វើបច្ចុប្បន្នភាពអត្រាផ្ទាល់ដោយជោគជ័យ។</string>
+    <string name="converter_formatting_title">ច្បាប់ទម្រង់ផ្ទាល់ខ្លួន</string>
+    <string name="converter_formatting_subtitle">កំណត់របៀបបង្ហាញតម្លៃ USD និង KHR។</string>
+    <string name="converter_symbol_style">រចនាប័ទ្មស្លាករូបិយប័ណ្ណ</string>
+    <string name="converter_style_symbol">$ / ៛</string>
+    <string name="converter_style_iso">USD / KHR</string>
+    <string name="converter_style_khmer">ដុល្លារ / រៀល</string>
+    <string name="converter_style_none">គ្មាន</string>
+    <string name="converter_symbol_position">ទីតាំងស្លាក</string>
+    <string name="converter_pos_leading">ខាងមុខ</string>
+    <string name="converter_pos_trailing">ខាងក្រោយ</string>
+    <string name="converter_khr_rounding">ការបង្គត់ប្រាក់រៀល (KHR)</string>
+    <string name="converter_round_exact">ជាក់លាក់</string>
+    <string name="converter_round_100">100 ៛</string>
+    <string name="converter_round_500">500 ៛</string>
+    <string name="converter_round_1000">1,000 ៛</string>
+    <string name="converter_usd_decimals">ខ្ទង់ទសភាគ USD</string>
+    <string name="converter_grouping_toggle">សញ្ញាក្បៀសខ្ទង់ពាន់</string>
+    <string name="converter_grouping_desc">បញ្ចូលសញ្ញាក្បៀសរាល់បីខ្ទង់។</string>
+    <string name="converter_khmer_digits_toggle">លេខខ្មែរ (០–៩)</string>
+    <string name="converter_khmer_digits_desc">បង្ហាញលទ្ធផលបំប្លែងជាអក្សរលេខខ្មែរ។</string>
+    <string name="converter_plus_sign_toggle">បង្ហាញសញ្ញាបូក (+)</string>
+    <string name="converter_plus_sign_desc">ដាក់សញ្ញាបូកខាងមុខចំនួនវិជ្ជមាន។</string>
+    <string name="converter_auto_sync_toggle">ធ្វើបច្ចុប្បន្នភាពអត្រាស្វ័យប្រវត្តិ</string>
+    <string name="converter_auto_sync_desc">ទាញយកអត្រា USD/KHR ថ្មីដោយស្វ័យប្រវត្តិពេលចាស់។</string>
+    <string name="converter_manual_rate_label">កំណត់អត្រាផ្ទាល់ (1 USD → KHR)</string>
+    <string name="converter_manual_rate_invalid">សូមបញ្ចូលអត្រាត្រឹមត្រូវចន្លោះ 1 ដល់ 1,000,000។</string>
+    <string name="converter_apply_rate">អនុវត្ត</string>
+    <string name="converter_rate_saved_msg">បានអនុវត្តអត្រាប្តូរប្រាក់ផ្ទាល់។</string>
+    <string name="converter_quick_table_title">តារាងបំប្លែងរហ័ស</string>
+    <string name="converter_quick_table_desc">ចុចលើជួរណាមួយដើម្បីដាក់ចំនួនទឹកប្រាក់នោះ។</string>
+    <string name="settings_open_converter">កម្មវិធីបំប្លែង USD ↔ KHR</string>
+    <string name="settings_open_converter_desc">អត្រាផ្ទាល់ ការបង្គត់ប្រាក់រៀល និងទម្រង់ផ្ទាល់ខ្លួន។</string>
+
+    <!-- Wallets & Transfers -->
+    <string name="wallets_title">កាបូបលុយ និងគណនី</string>
+    <string name="wallets_add">កាបូបថ្មី</string>
+    <string name="wallets_edit">កែសម្រួលកាបូប</string>
+    <string name="wallets_unknown">កាបូបដែលបានលុប</string>
+    <string name="wallet_cash_usd">សាច់ប្រាក់ USD</string>
+    <string name="wallet_cash_khr">សាច់ប្រាក់ KHR</string>
+    <string name="wallet_bank">ធនាគារ</string>
+    <string name="wallet_mobile">កាបូបអេឡិចត្រូនិក</string>
+    <string name="wallet_type_cash">សាច់ប្រាក់</string>
+    <string name="wallet_type_bank">ធនាគារ</string>
+    <string name="wallet_type_mobile">ទូរស័ព្ទ</string>
+    <string name="wallet_type_card">កាត</string>
+    <string name="wallet_type_other">ផ្សេងៗ</string>
+    <string name="wallets_name_label">ឈ្មោះកាបូប</string>
+    <string name="wallets_type_label">ប្រភេទគណនី</string>
+    <string name="wallets_currency_label">រូបិយប័ណ្ណ</string>
+    <string name="wallets_initial_balance_label">សមតុល្យដើមគ្រា</string>
+    <string name="wallets_icon_label">រូបតំណាង</string>
+    <string name="wallets_total_across">សរុបតាមកាបូបទាំងអស់</string>
+    <string name="wallets_count_label">កាបូប %1$d</string>
+    <string name="wallets_activity_counts">ប្រតិបត្តិការ %1$d • ផ្ទេរ %2$d</string>
+    <string name="wallets_saved_msg">បានរក្សាទុកកាបូប</string>
+    <string name="wallets_deleted_msg">បានលុបកាបូប។ កំណត់ត្រាត្រូវបានផ្លាស់ទៅកាបូបលំនាំដើម។</string>
+    <string name="wallets_delete_last_blocked">ត្រូវតែមានកាបូបយ៉ាងហោចណាស់មួយ។</string>
+    <string name="wallets_delete_confirm_title">លុបកាបូបឬ?</string>
+    <string name="wallets_delete_confirm_msg">ប្រតិបត្តិការ និងការផ្ទេរដែលភ្ជាប់ជាមួយ %1$s នឹងត្រូវផ្លាស់ទៅកាបូបលំនាំដើម។</string>
+    <string name="wallets_empty_title">មិនទាន់មានកាបូបទេ</string>
+    <string name="wallets_empty_desc">បន្ថែមកាបូបសាច់ប្រាក់ ធនាគារ ឬកាបូបទូរស័ព្ទដើម្បីតាមដានសមតុល្យដាច់ដោយឡែក។</string>
+    <string name="wallets_need_two_transfer">បង្កើតកាបូបយ៉ាងហោចណាស់ពីរដើម្បីផ្ទេរប្រាក់។</string>
+    <string name="wallets_manage">គ្រប់គ្រង</string>
+    <string name="home_wallets_title">កាបូបលុយ</string>
+    <string name="home_transfer_action">ផ្ទេរប្រាក់</string>
+    <string name="tx_field_wallet">កាបូប / គណនី</string>
+    <string name="settings_manage_wallets">គ្រប់គ្រងកាបូបលុយ និងគណនី</string>
+    <string name="settings_manage_wallets_desc">សាច់ប្រាក់ ធនាគារ កាបូបទូរស័ព្ទ និងការផ្ទេរឆ្លងរូបិយប័ណ្ណ។</string>
+
+    <!-- Transfers -->
+    <string name="transfer_title">ផ្ទេរប្រាក់រវាងកាបូប</string>
+    <string name="transfer_action">ផ្ទេរប្រាក់</string>
+    <string name="transfer_from_label">ពីកាបូប</string>
+    <string name="transfer_to_label">ទៅកាបូប</string>
+    <string name="transfer_amount_label">ចំនួនទឹកប្រាក់ផ្ញើ</string>
+    <string name="transfer_received_label">ចំនួនទឹកប្រាក់ទទួល</string>
+    <string name="transfer_rate_label">អត្រាប្តូរប្រាក់ (1 USD → KHR)</string>
+    <string name="transfer_manual_override">កែចំនួនទឹកប្រាក់ទទួលដោយផ្ទាល់</string>
+    <string name="transfer_auto_rate_hint">បំប្លែងស្វ័យប្រវត្តិតាម 1 USD = %1$s ៛</string>
+    <string name="transfer_note_label">កំណត់ចំណាំ (ស្រេចចិត្ត)</string>
+    <string name="transfer_recent_title">ការផ្ទេរថ្មីៗ</string>
+    <string name="transfer_empty_title">មិនទាន់មានការផ្ទេរទេ</string>
+    <string name="transfer_empty_desc">ផ្ទេរប្រាក់រវាងសាច់ប្រាក់ ធនាគារ និងកាបូបទូរស័ព្ទដោយបំប្លែង USD/KHR ស្វ័យប្រវត្តិ។</string>
+    <string name="transfer_saved_msg">បានកត់ត្រាការផ្ទេរប្រាក់</string>
+    <string name="transfer_deleted_msg">បានលុបការផ្ទេរប្រាក់</string>
+    <string name="transfer_error_invalid">សូមជ្រើសរើសកាបូបពីរខុសគ្នា និងបញ្ចូលចំនួនទឹកប្រាក់វិជ្ជមានត្រឹមត្រូវ។</string>
+    <string name="transfer_delete_confirm_title">លុបការផ្ទេរប្រាក់ឬ?</string>
+    <string name="transfer_delete_confirm_msg">សកម្មភាពនេះនឹងលុបកំណត់ត្រាផ្ទេរ និងធ្វើបច្ចុប្បន្នភាពសមតុល្យកាបូបទាំងពីរ។</string>
+</resources>
